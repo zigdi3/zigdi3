@@ -13,9 +13,8 @@ Graduated in Internet System Associate. Like cats, Dragon Ball Z,  javascript an
 [![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=zigdi3&hide=html,handlebars&layout=compact&locale=en)](https://github.com/anuraghazra/github-readme-stats)
 
 #### My principal projects are:  
-[![Readme Card](https://github-stats-extended.vercel.app/api/pin/?username=zigdi3&repo=flash-card-api&locale=en)](https://github.com/zigdi3/flash-card-api)  
-
-[![Readme Card](https://github-stats-extended.vercel.app/api/pin/?username=zigdi3&repo=manger-banckend&locale=en)](https://github.com/zigdi3/manger-banckend)
+[CurriculoCerto](https://www.curriculocerto.pro/)
+[Madame-moon](https://madamemoon.com.br/)
 
 #### Job Contact:
 Email me for: diegozigoto@gmail.com
