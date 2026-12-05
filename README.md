@@ -7,7 +7,7 @@ Graduated in Internet System Associate. Like cats, Dragon Ball Z,  javascript an
 
 #### Working at:
 - Software Engineer at [Totvs](https://www.linkedin.com/company/totvs/about/)
-- Student on [UFV]([https://www.ufv.br/)
+- Student on [UFV](https://www.ufv.br/)
 
 #### My hard skilled languages are:
 [![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=zigdi3&hide=html,handlebars&layout=compact&locale=en)](https://github.com/anuraghazra/github-readme-stats)
