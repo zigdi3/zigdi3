@@ -6,7 +6,7 @@ Graduated in Internet System Associate. Like cats, Dragon Ball Z,  javascript an
 [![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=zigdi3&show_icons=true&theme=onedark&hide=issues&include_all_commits=true,prs&locale=en)](https://github.com/anuraghazra/github-readme-stats)
 
 #### Working at:
-- Software Engineer at [Totvs](https://www.linkedin.com/company/totvs/about/)
+- Software Engineer at [TOTVS](https://www.linkedin.com/company/totvs/about/)
 - Student on [UFV](https://www.ufv.br/)
 
 #### My hard skilled languages are:
